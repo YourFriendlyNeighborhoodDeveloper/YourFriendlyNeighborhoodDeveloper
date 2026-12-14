@@ -1,11 +1,11 @@
 # Ryan Keeling
 
-**DevOps & Infrastructure Engineer at Abraxas Technologies** · Software engineer in Saginaw, Michigan
+**Software Engineer** · Founder of Abraxas Technologies · Saginaw, Michigan
 
-I build event pipelines, compliance-first backends, iOS apps and full-stack web platforms, and ship them with tests,
-metrics and reproducible deployments.
+I build native iOS apps, event pipelines, compliance-first backends and full-stack web platforms, and ship them with
+tests, metrics and reproducible deployments.
 
-**[Portfolio and contact](https://abraxastechnologies.xyz)** · **[LinkedIn](https://www.linkedin.com/in/ryan-keeling-400a98372)**
+**[Portfolio and contact](https://abraxastechnologies.xyz)** · **[Résumé (PDF)](https://abraxastechnologies.xyz/resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/ryan-keeling-400a98372)**
 
 ## Featured projects
 
@@ -18,7 +18,7 @@ metrics and reproducible deployments.
 | [**NFT Marketplace**](https://github.com/YourFriendlyNeighborhoodDeveloper/nft-marketplace) | React marketplace front end on a live API: carousels, auction countdowns, sorting, dynamic routes. Simplified.org internship | | [Demo](https://yourfriendlyneighborhooddeveloper.github.io/nft-marketplace/) |
 
 **Private, code available on request:** **Eastwood**, a compliance-first AI sales platform for insurance agencies
-(Python and FastAPI, TypeScript and XState, Kafka; 1,037 tests passing; [overview](https://eastwood-two.vercel.app)),
+(Python and FastAPI, TypeScript and XState, Kafka; 1,135 tests passing; [overview](https://eastwood-two.vercel.app)),
 and **ReelPhotos 2**, an iOS multi-source video app with a server-side video catalog on PostgreSQL 17.
 
 ## Tools
